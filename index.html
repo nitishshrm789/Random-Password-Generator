@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Random Password Generator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <div class="card">
+        <h1 class="title">Random Password Generator</h1>
+
+        <div class="output">
+          <input
+            id="password"
+            class="password"
+            readonly
+            placeholder="Your secure password will appear here"
+          />
+          <button id="copyBtn" class="btn small">Copy</button>
+        </div>
+
+        <div class="controls">
+          <label class="row">
+            <span>Length</span>
+            <div class="length-controls">
+              <input
+                type="range"
+                id="lengthRange"
+                min="4"
+                max="64"
+                value="16"
+              />
+              <input
+                type="number"
+                id="lengthNumber"
+                min="4"
+                max="64"
+                value="16"
+              />
+            </div>
+          </label>
+
+          <label class="checkbox"
+            ><input type="checkbox" id="lowercase" checked /> Include
+            lowercase</label
+          >
+          <label class="checkbox"
+            ><input type="checkbox" id="uppercase" checked /> Include
+            uppercase</label
+          >
+          <label class="checkbox"
+            ><input type="checkbox" id="numbers" checked /> Include
+            numbers</label
+          >
+          <label class="checkbox"
+            ><input type="checkbox" id="symbols" /> Include symbols</label
+          >
+
+          <div class="actions">
+            <button id="generateBtn" class="btn primary">Generate</button>
+            <div class="strength" id="strength">
+              <div class="strength-bar" id="strengthBar"></div>
+              <span id="strengthText">Strength</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="hint">
+          Tip: Use a combination of length and character types for best
+          security.
+        </p>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
